@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+gunicorn
+# Database
+sqlalchemy
+psycopg2-binary
+pydantic
+email-validator
+pydantic-settings
+# Authentication
+passlib[bcrypt]
+bcrypt==4.0.1
+python-jose[cryptography]
+python-multipart
